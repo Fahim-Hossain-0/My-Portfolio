@@ -1,2 +1,10 @@
 node_modules
+<<<<<<< HEAD
 .next
+=======
+.next
+out
+.env.local
+.DS_Store
+*.log
+>>>>>>> ef5142186a6c793741e2c7d0d369de6fa603e7b5
